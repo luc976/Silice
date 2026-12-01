@@ -13,7 +13,7 @@ void main()
   int leds = 1;
   int dir  = 0;
   while (1) {
-    pause(1000000);
+    pause(10000000);
     if (leds == 128 || leds == 1) { dir = 1-dir; }
     if (dir) {
       leds = leds << 1;
