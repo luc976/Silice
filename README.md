@@ -1,6 +1,7 @@
 # Silice
 *A language for hardcoding algorithms with pipelines and parallelism into FPGA hardware*
 
+test
 ---
 **Quick links:**
 - To set up Silice, see the [getting started](GetStarted.md) guide.
