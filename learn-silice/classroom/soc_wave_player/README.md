@@ -29,7 +29,7 @@ send share the results with everyone!
 
 ## Setup instructions
 
-- Format the SDcard in FAT32 and insert it into the board.
+- Format the SDcard in FAT32 and insert it into the board.ARCH = riscv-name-elf
 - Connect speakers or headphones to the board with the stereo jack.
   > **Warning:**  Beware that the generated sounds can be loud and very high pitched. Set volume to a minimum, do **not** wear the headphones when starting
   a design.
